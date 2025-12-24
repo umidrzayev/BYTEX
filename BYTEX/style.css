@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root{
+    --font-main:'Roboto', sans-serif;
+    
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: var(--font-main);
+    font-size: 1.6rem;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+.container{
+    max-width: 114rem;
+    margin: 0 auto;
+    padding: orem 1rem;
+}
+
+
+
+.top_nav{
+    width: 100%;
+    height: 4rem;
+    background-color: black;
+}
+.top_nav_container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top_nav_wrap{
+    display: flex;
+    color: white;
+}
+.top_nav_p{
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+.top_nav_link{
+    margin-left: 0.6rem;
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-decoration: underline;
+    color: red;
+}
+
+
+.nav{
+    width: 100%;
+    height: 8rem;
+    border-bottom: 1px solid rgb(232, 223, 223) ;
+}
+
+.nav_container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_list{
+    display: flex;
+}
+.social{
+    display: flex;
+}
+.nav_logo{
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: black;
+}
+.nav_item{
+    margin: 0rem 2rem;
+}
+.nav_link{
+    padding: 0.6rem;
+    color: black;
+}
+#link1:hover{
+    color: red;
+     text-decoration: underline;
+}
+#link2:hover{
+    color: rgb(156, 105, 105);
+}
+#link3:hover{
+    color: rgb(39, 247, 2);
+}
+#link4:hover{
+    color: rgb(246, 142, 63);
+}
+
+
+.nav_form{
+    padding: 0.4rem;
+    background-color: rgb(214, 213, 213);
+    display: flex;
+    align-items: center;
+}
+.nav_input{
+    padding: 0.4rem;
+    background-color: transparent;
+    outline: none;
+    border: none;
+}
+.nav .social{
+    color: black;
+    padding: 1.7rem 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.nav .social i{
+    padding: 0 0.7rem;
+    color: black;
+}
+.nav .social i:hover{
+    color: rgb(48, 43, 43);
+    transition: 0.3s;
+}
+.nav .social i:before{
+    margin-left: 0.8rem;
+    cursor: pointer;
+}
+
+
+.header_container{
+    width: 100%;
+    display: flex;
+    margin-top: 4rem;
+}
+.header_filter{
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.filter_link{
+    color: black;
+}
+
+
+.section{
+    margin-top: 10rem;
+}
+.category_p{
+    border-left: 1.6rem solid red;
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: red;
+    font-size: 1.5rem;
+}
+.section_head{
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 4rem;
+}
+.title{
+    font-size: 2.6rem;
+}
+
+
+.swiper {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 5rem;
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+.categories{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(14rem,1fr));
+    grid-gap: 2rem;
+}
+.categ{
+    text-align: center;
+    padding: 3rem;
+    border: 1px solid rgb(233, 230, 230);
+    cursor: pointer;
+    border-radius: 1.5rem;
+}
+.categ:hover{
+    background-color: rgb(252, 34, 34);
+}
+.categ_icon{
+    height: auto;
+}
+.categ_name{
+    padding-top: 1rem;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+.trend{
+    background-color: black;
+    padding: 0rem 6rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(22rem,1fr));
+    grid-gap: 2rem;    
+    align-items: center;
+}
+.trend_img{
+    width: 100%;
+}
+.trend_p{
+    color: green;
+    font-weight: 600;
+    font-size: 25px;
+}
+.trend_title{
+    color: white;
+    font-size: 4rem;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+.trend_btn{
+    background-color: green;
+    padding: 1rem 2rem;
+    color: white;
+    border-radius: 20px;
+}
+
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.product_cart{
+    width: 300px;
+    text-align: center;
+    margin: 15px;
+    overflow: hidden;
+}
+.product_cart img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.cart_text{
+    padding: 10px;
+
+}
+.cart_text h3{
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+.cart_text p{
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+.cart_text s{
+    color: red;
+    font-weight: bold;
+}
+.cart_btn{
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.cart_btn:hover{
+    background-color: #e65c00;
+}
+
+.official_services{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(22rem,1fr));
+    grid-gap: 3rem; 
+}
+.service{
+    text-align: center;
+}
+.title_service{
+    margin: 1rem 0rem;
+    margin-bottom: 1%;
+}
+
+/* Footer */
+.footer{
+    margin-top: 10rem;
+    background-color: black;
+}
+.footer_container{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(22rem,1fr));
+    grid-gap: 3rem;
+    padding: 8rem 0rem;
+    color: white;
+}
+.footer_title
+{
+    font-size: 2.5rem;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 1.2rem;
+}
+.footer_itm{
+    margin: 0.5rem 0rem;
+}
+.bottom_container{
+    width: 100%;
+    text-align: center;
+}
+.copyright{
+    color: grey;
+    padding: 1rem 0rem;
+}
+ .about-selection{
+    padding: 40px 16px;
+    background: #f5f7fa;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ .about-inner{
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+ }
+ .about-side{
+    flex: 0 0 200px;
+    text-align: left;
+ }
+ .about-side h2{
+    font-size: 28px;
+    margin: 0;
+ }
+ .about-card{
+    background: linear-gradient(180deg,#ffffff);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    padding: 22px;
+    border-radius: 12px;
+   
+}
+.about-card p{
+    margin: 0;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #22303f;
+}
